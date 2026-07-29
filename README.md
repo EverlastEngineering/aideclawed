@@ -134,6 +134,10 @@ Before data is used for professional review or aggregate improvement, the pipeli
 
 Anonymization is not automatically irreversible. The system must document residual re-identification risk, minimize collection, separate operational data from research data, and never treat consent as blanket permission for unrelated uses.
 
+### Safety governance
+
+The normative [Threat Model and Access Control Policy](THREAT-MODEL-AND-ACCESS-CONTROL.md) defines deny-by-default authorization, custody-dispute handling, foster-care access, and protected routing when a guardian may be unsafe. It should be read alongside the [social and clinical ethics review](social-adversarial-review.md) and [technical security review](technical-adversarial-review.md). These documents define product requirements that still require jurisdiction-specific legal, safeguarding, privacy, and clinical review before deployment.
+
 ## 7. Professional collaboration and responsible improvement
 
 ### How PITL helps professionals
